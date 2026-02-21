@@ -43,8 +43,8 @@ class Library{
 		System.out.println("Author: "+author);
 		System.out.println("Price: "+price);
 		if(available)
-		    System.out.println("Availability Ststus: Available");
+		    System.out.println("Availability Status: Available");
 		else
-		    System.out.println("Availability Ststus: Issued");
+		    System.out.println("Availability Status: Issued");
 	}
 }
